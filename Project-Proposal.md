@@ -1,3 +1,5 @@
+## Game Details
+
 ### Game Play:
 Game play begins with the title screen. The player will click the New Game button and then choose his or her difficulty. (choose different ships???). Each level will be a long space corridor that constantly pushes the player towards the end of the map.
 The player will be able to move up, down, left, and right within the screen. The player will also be able to shoot enemies. When enemies are destroyed, points will be added to the player’s score and on occasion, items will be dropped. These items can be either money or power-ups.
