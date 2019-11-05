@@ -1,4 +1,4 @@
-#Project Proposal
+# Project Proposal
 ## Overview
 NAME OF GAME is a top-down perspective space shooter set in the 31st century. The player pilots a ship through space while being attacked by a variety of alien vessels. The player is not without help, as he gains powerups and abilities at the completion of each level. The ship can be moved in all four directions and fire forward, while the enemy ships attack in a variety of patterns. The objective of the game is to survive the enemy attacks while destroying enemy ships to make it to the final boss. 
 
