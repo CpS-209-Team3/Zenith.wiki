@@ -62,16 +62,12 @@ For each level, the player will move upwards vertically. As the player progresse
 - Real time Animation
 - Basic bosses at every level (high health, high damage, unique sprite)
 ### A-Level
-- Difficulty Levels
-   - Completing a level sends you to the shop page where you upgrade your ship
-   - Automatically saves
-   - Different bosses at every level
 - Starship
    - Variable max speed
    - Variable max fire rate
    - Variable max health
 - Enemies
-   - Bosses
+   - Unique bosses at every level
    - More health
    - Slower movement speed
    - Unique fire patterns and projectiles
@@ -79,10 +75,12 @@ For each level, the player will move upwards vertically. As the player progresse
 - 2 types of basic enemies
    - Lightweight (low health, low damage)
    - Heavyweight (More health, medium damage)
+### Bonus
 - Add money
    - Earn money by destroying ships
    - Money is translated into score at the end of the game.
-### Bonus
+- Difficulty Levels
+   - Completing a level sends you to the shop page where you upgrade your ship
 - Power ups
    - Double damage
    - Shotgun spread
