@@ -18,11 +18,8 @@ For each level, the player will move upwards vertically. As the player progresse
 
 # Sketch:
 
-![](https://imgur.com/BUi0hIZ)
+![](https://imgur.com/a/yXrqUTA)
 
-# Features:
-
-#
 # Features:
 
 ## C-Level
