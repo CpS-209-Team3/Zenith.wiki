@@ -10,7 +10,7 @@ Money will be used at the end of each level to purchase upgrades or power-ups. P
 To successfully complete a level, the player must destroy the level's boss and have at least one point of health left. Health is decremented whenever an enemy projectile, ship, or asteroid touches the player.
 
 ### Scoring:
-To score points, the player must destroy enemy ships and asteroids. Each enemy ship will have a certain number of points that can be achieved from destruction, depending on the current game difficulty and the specific difficulty of each enemy.
+To score points, the player must destroy enemy ships and bosses. Each enemy ship will have a certain number of points that can be achieved from destruction, depending on the current game difficulty and the specific difficulty of each enemy.
 
 ### Level layout:
 For each level, the player will move upwards vertically. As the player progresses, the enemies will either increase in difficulty, number, or both.
