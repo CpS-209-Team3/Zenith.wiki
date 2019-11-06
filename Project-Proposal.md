@@ -15,3 +15,86 @@ To score points, the player must destroy enemy ships and asteroids. Each enemy s
 
 ### Level layout:
 For each level, the player will move upwards vertically. As the player progresses, the enemies will either increase in difficulty, number, or both.
+
+# Sketch:
+
+
+
+# Features:
+
+# C-Level
+##Basic background screen
+###Space
+##Starship
+###Sprite
+###Movement (Speed, acceleration, direction(any))
+###Health
+###hoots basic projectiles straight forward
+###Fire Rate
+##Basic enemies
+###Health
+###forward movement
+##Title Screen
+###Links to different screens
+###Options dropdown
+###Load game
+###Start new game
+##About Screen
+###Basic description
+##Credit
+##Scoring
+###Score = distance + units killed
+##Difficulty Levels
+###Show when user progresses to the next level
+###Five levels
+##Sound Effects
+###Explosions
+###Firing
+###Taking damage
+##Cheat mode
+###Starship HP = 100000000
+##Help screen
+###Explains how to play
+##Game save/load
+###Storing objects
+###Keeping a record of games in title
+#B-Level
+##Real time Animation
+##Basic bosses at every level (high health, high damage, unique sprite)
+#A-Level
+##Difficulty Levels
+###Completing a level sends you to the shop page where you upgrade your ship
+###Automatically saves
+###Different bosses at every level
+##Starship
+###Variable max speed
+###Variable max fire rate
+###Variable max health
+##Enemies
+###Bosses
+###More health
+###Slower movement speed
+###Unique fire patterns and projectiles
+###Enemies fire projectiles
+##2 types of basic enemies
+###Lightweight (low health, low damage)
+###Heavyweight (More health, medium damage)
+##Add money
+###Earn money by destroying ships
+###Money is translated into score at the end of the game.
+#Bonus
+##Power ups
+###Double damage
+###Shotgun spread
+###Increased fire rate
+###Double max speed, and increased acceleration
+###More health
+##Variable background
+##Sound Effects
+###Bosses have unique theme music
+###Different projectiles make different sounds when shot
+##Choose your own ship
+##2 more types of enemies
+###Suicide ships that after a set time dive toward ships current location
+###Laser ships that charge up
+###Low hp on both
