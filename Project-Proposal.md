@@ -16,13 +16,13 @@ To score points, the player must destroy enemy ships and asteroids. Each enemy s
 ### Level layout:
 For each level, the player will move upwards vertically. As the player progresses, the enemies will either increase in difficulty, number, or both.
 
-# Sketch:
+## Sketch:
 
 ![sketch](https://user-images.githubusercontent.com/46009030/68269311-564f8d00-0027-11ea-805f-2fcd42ef417d.jpg)
 
-# Features:
+## Features:
 
-## C-Level
+### C-Level
 - Basic background screen
    - Space
 - Starship
@@ -58,10 +58,10 @@ For each level, the player will move upwards vertically. As the player progresse
 - Game save/load
    - Storing objects
    - Keeping a record of games in title
-## B-Level
+### B-Level
 - Real time Animation
 - Basic bosses at every level (high health, high damage, unique sprite)
-## A-Level
+### A-Level
 - Difficulty Levels
    - Completing a level sends you to the shop page where you upgrade your ship
    - Automatically saves
@@ -82,7 +82,7 @@ For each level, the player will move upwards vertically. As the player progresse
 - Add money
    - Earn money by destroying ships
    - Money is translated into score at the end of the game.
-## Bonus
+### Bonus
 - Power ups
    - Double damage
    - Shotgun spread
