@@ -18,7 +18,7 @@ For each level, the player will move upwards vertically. As the player progresse
 
 # Sketch:
 
-![](https://imgur.com/a/yXrqUTA)
+![sketch](https://user-images.githubusercontent.com/46009030/68269311-564f8d00-0027-11ea-805f-2fcd42ef417d.jpg)
 
 # Features:
 
