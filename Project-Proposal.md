@@ -1,7 +1,6 @@
 # Project Proposal
 ## Overview
-Zenith is a top-down perspective space shooter set in the 31st century. The player pilots a ship through space while being attacked by a variety of alien vessels. However the player is not without help, as he gains powerups and abilities at the completion of each level. The ship can be moved in all four directions and fire forward, while the enemy ships attack in a variety of patterns. The objective of the game is to survive the enemy attacks while destroying enemy ships to make it to the final boss. 
-
+Zenith is a top-down perspective space shooter set in the 31st century. The player is on a secret mission to destroy the evil alien emperor Malzor, who has stolen the player's last banana. Along the way the player must destroy hoards of alien mercenaries and minions and the emperors personal body guards. However the player is not without hope, as he gains power-ups and perks along the way. The ship can be moved in all four directions and fires a powerful laser cannon, while enemy ships attack in a great variety of ways. The objective of the game is to make it past all of the alien hoards and kill the evil emperor in order to take back your precious banana.
 ## Game Details
 
 ### Game Play:
