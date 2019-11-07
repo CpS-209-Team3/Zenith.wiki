@@ -60,20 +60,11 @@ For each level, the player will move upwards vertically. As the player progresse
 ### B-Level
 - Real time Animation
 - Basic bosses at every level (high health, high damage, unique sprite)
-### A-Level
-- Starship
-   - Variable max speed
-   - Variable max fire rate
-   - Variable max health
 - Enemies
-   - Unique bosses at every level
-   - More health
-   - Slower movement speed
-   - Unique fire patterns and projectiles
    - Enemies fire projectiles
-- 2 types of basic enemies
-   - Lightweight (low health, low damage)
-   - Heavyweight (More health, medium damage)
+### A-Level
+- Mobile version
+
 ### Bonus
 - Add money
    - Earn money by destroying ships
@@ -91,8 +82,19 @@ For each level, the player will move upwards vertically. As the player progresse
    - Bosses have unique theme music
    - Different projectiles make different sounds when shot
 - Choose your own ship
-- 2 more types of enemies
-   - Suicide ships that after a set time dive toward ships current location
-   - Laser ships that charge up
-   - Low hp on both
+- Four types of enemies
+   - "Kamikaze" - Suicide ships that after a set time dive toward your current location
+   - "Glass Cannon" - ships with very high damage but low health
+   - Lightweight (low health, low damage)
+   - Heavyweight (More health, medium damage)
+- Starship
+   - Variable max speed
+   - Variable max fire rate
+   - Variable max health
+- Enemies
+   - Unique bosses at every level
+   - More health
+   - Slower movement speed
+   - Unique fire patterns and projectiles
+
 
