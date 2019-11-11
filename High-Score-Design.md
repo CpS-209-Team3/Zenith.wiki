@@ -11,7 +11,9 @@ In Progress.
 
 ## High Scores Classes
 [HiScore Class (Individual Score)](https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Highscores/HiScore.cs)
+
 [HighScores Class (List of Scores)](https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Highscores/HighScores.cs)
+
 [HighScoresTest Class](https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Highscores/HighScoresTest.cs)
 
 ## High Score Screens Concept
