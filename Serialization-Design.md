@@ -11,8 +11,10 @@ When a player creates a new game, he/she is prompted to enter a name. This creat
 
 * Save/Load Methods
 
+https://github.com/CpS-209-Team3/Zenith/commit/6fac781c9a6259852953df00aa79a73dcce12e05#diff-5588f295723d2f32785895ecbd4b245f
 
 * Unit Tests
 
+https://github.com/CpS-209-Team3/Zenith/commit/6fac781c9a6259852953df00aa79a73dcce12e05#diff-24f25b7424a23b7a6efcacc48b6b61c7
 
 
