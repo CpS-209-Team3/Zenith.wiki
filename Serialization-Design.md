@@ -9,10 +9,10 @@ When a player creates a new game, he/she is prompted to enter a name. This creat
 
 ### Relevant Source Code Links:
 
-[Save/Load Methods]
+* Save/Load Methods
 
 
-[Unit Tests]
+* Unit Tests
 
 
-Unit Test Load File:
+
