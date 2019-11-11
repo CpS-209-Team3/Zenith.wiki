@@ -1,10 +1,8 @@
 ## Alpha
 Due Nov. 22, 2019
 
-| Date    | Accomplished                              | Time          | Status |
+| Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- |
-| 11/5/19 | Initial meeting, Brainstorming, and Proposal Work | 1 hr | d |
-| 11/6/19 | Individual Prep for Proposal | 40 mins | d |
 
 ## Beta
 Due Nov. 22, 2019
