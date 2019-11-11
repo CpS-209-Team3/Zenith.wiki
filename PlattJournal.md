@@ -5,3 +5,4 @@
 | 11/7/19 | Sprites | 30 mins |
 | 11/8/19 | High Scores Design | 1 hr |
 | 11/11/19 | High Scores Design | 1 hr 50 mins |
+| Total |  | 5 hrs |
