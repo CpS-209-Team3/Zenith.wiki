@@ -3,3 +3,4 @@
 | 11/5/19 | Initial meeting, Brainstorming, and Proposal Work | 1 hr |
 | 11/6/19 | Individual Prep for Proposal | 40 mins |
 | 11/7/19 | Sprites | 30 mins |
+| 11/8/19 | High Scores Design | 1 hr |
