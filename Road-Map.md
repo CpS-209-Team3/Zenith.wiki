@@ -5,12 +5,12 @@ Due Nov. 22, 2019
 | :------------- | :---------- | :----------- |
 
 ## Beta
-Due Nov. 22, 2019
+Due Dec. 6, 2019
 
 | Name      | Type      | Developer | Status    |
 
 ## Release Candidate
-Due Nov. 22, 2019
+Due Dec. 9, 2019
 
 | Name      | Type      | Developer | Status    |
 
