@@ -8,10 +8,12 @@ Due Nov. 22, 2019
 
 ## Beta
 Due Nov. 22, 2019
+
 | Name      | Type      | Developer | Status    |
 
 ## Release Candidate
 Due Nov. 22, 2019
+
 | Name      | Type      | Developer | Status    |
 
 ## Key Responsibilities
