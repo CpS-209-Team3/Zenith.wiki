@@ -1,5 +1,4 @@
 # High Scores
-In Progress.
 
 ## High Score Design
 * Player earns 10 points per second in the game as counted by a timer (1 point per 0.1 seconds)
