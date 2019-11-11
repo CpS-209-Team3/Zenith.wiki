@@ -5,7 +5,8 @@ When a player creates a new game, he/she is prompted to enter a name. This creat
 
 * To load a game the user will be able to select a game from a list of text files that will be drawn from the saved text files. If there are no saved games, the list will be empty.
 
-#Source Code Links:
+# Source Code Links:
+
 [Save/Load Methods]
 
 
