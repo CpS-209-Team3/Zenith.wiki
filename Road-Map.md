@@ -15,6 +15,9 @@ Due Dec. 6, 2019
 
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
+| Collision Detection | Required | Evans | Not Started |
+| Multiple Ship Options | Optional | ??? | Not Started |
+| Parallax Scrolling | Optional | Platt | Not Started |
 
 ## Release Candidate
 Due Dec. 9, 2019
