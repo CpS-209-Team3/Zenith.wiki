@@ -6,7 +6,9 @@ Due Nov. 22, 2019
 | Title Screen | Required | Platt | Not Started |
 | Auxiliary Screens | Required | Platt | Not Started |
 | Gameplay | Required | Evans | Not Started |
+| Save/Load | Required | Gonzales | Not Started |
 | Sound Effects | Required | Platt | Not Started |
+| Cheat Mode | Required | Evans | Not Started |
 
 ## Beta
 Due Dec. 6, 2019
