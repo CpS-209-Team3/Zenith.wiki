@@ -16,5 +16,9 @@
 [HighScoresTest Class](https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Highscores/HighScoresTest.cs)
 
 ## High Score Screens Concept
-In Progress.
+* New High Score Screen
+![IMG_3054](https://user-images.githubusercontent.com/57413093/68703093-e6c22c00-0557-11ea-8fc2-cf7416b14dab.jpg)
+
+* High Scores Screen
+![IMG_3055](https://user-images.githubusercontent.com/57413093/68703102-e9248600-0557-11ea-9159-d7e84150a9f4.jpg)
 
