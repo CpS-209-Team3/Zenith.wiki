@@ -3,6 +3,10 @@ Due Nov. 22, 2019
 
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
+| Title Screen | Required | Platt | Not Started |
+| Auxiliary Screens | Required | Platt | Not Started |
+| Gameplay | Required | Evans | Not Started |
+| Sound Effects | Required | Platt | Not Started |
 
 ## Beta
 Due Dec. 6, 2019
