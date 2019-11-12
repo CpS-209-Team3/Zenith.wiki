@@ -1,7 +1,7 @@
 ## Alpha
 Due Nov. 22, 2019
 
-| Date    | Accomplished                              | Time          | Status |
+| Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
 | 11/5/19 | Initial meeting, Brainstorming, and Proposal Work | 1 hr | Not Started |
 
