@@ -4,14 +4,14 @@ When a player creates a new game, he/she is prompted to enter a name. This creat
 
 * Every time the game is saved a separate text file in the format "filename.txt" will be created. This saved text file will be in this general format:
 
-GameName
-LevelNumber
-LevelBaseTimer
-CurrentScore
-PlayerName
-StarshipType, StarshipHealth, ShipUpgrades, CurrentPerks, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration, 
-EnemyShipType, EnemyShipHealth, Damage, Firepattern, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration, ... 
-ProjectileType, Damage, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration ...
+GameName   
+LevelNumber   
+LevelBaseTimer   
+CurrentScore   
+PlayerName   
+StarshipType, StarshipHealth, ShipUpgrades, CurrentPerks, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     
+EnemyShipType, EnemyShipHealth, Damage, Firepattern, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     ...     
+ProjectileType, Damage, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     ...     
 
 * To load a game the user will be able to choose between two options: new game, and load game. Load game will load the previous save file.
 
