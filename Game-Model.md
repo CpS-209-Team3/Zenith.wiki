@@ -1,3 +1,5 @@
+![](https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/ClassDiagram.png)
+
 ## ZenithGame
 The central class of the Game Model. It holds all the necessities needed to bring all the game components together.
 
