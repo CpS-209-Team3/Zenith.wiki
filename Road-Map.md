@@ -35,7 +35,7 @@ Due Dec. 9, 2019
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
 | Background Music | Optional | Platt | Not Started |
-| Parallax Scrolling | Optional | Evans | Not Started |
+| Parallax Scrolling/Changing Background | Optional | Evans | Not Started |
 | Easter Eggs | Optional | Gonzales | Not Started |
 
 ## Key Responsibilities
