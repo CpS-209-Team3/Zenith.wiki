@@ -24,6 +24,7 @@ Due Dec. 9, 2019
 
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
+| Background Music | Optional | Platt | Not Started |
 
 ## Key Responsibilities
 * Caedmon Evans - 
