@@ -14,7 +14,7 @@ TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC      <br> ... <br>
 TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC      <br>  ...      <br>
 TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC    
 
-Alt - Legend
+Legend
 -------
 
 GAME = The name of the save file <br>
