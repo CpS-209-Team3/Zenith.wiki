@@ -50,8 +50,6 @@ This enemy will shoot lasers at the player every 120 game ticks. It will attempt
 
 ### Asteroids ![asteroid1resize](https://user-images.githubusercontent.com/57413093/68802580-3114dd00-062c-11ea-8121-a8c2b7d0eaf8.png)
 
-
-
 Asteroids are slow-moving rocks that will cause damage to the player and enemy ships. The amount of damage taken will be 300 points. Whenever a collision between an asteroid and a ship occurs, the asteroid will explode.
 
 ### Controls
@@ -72,13 +70,21 @@ In cheat mode, the player will not take any damage from enemy ships or lasers.
 
 ### Artificial Intelligence
 
-### Death
+Each enemy type will have its own specific artificial intelligence. As described in its section.
 
-The death of a ship is reached when that ship's health falls to zero or below. When this occurs, the ship will explode.
+### Enemy Death
+
+When an enemy dies, an explosion animation will play and the player's score will be incremented by the point value of the enemy ship.
+
+### Player Death
+
+When the player dies, he will be taken to the Results Screen.
 
 ## Game Screens
 
+### Results Screen
 
+This screen will display the results of the player's adventure: number of enemy kills, distance travelled, and the final score.
 
 ## Timing
 
