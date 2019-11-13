@@ -10,7 +10,7 @@ LevelBaseTimer
 CurrentScore   
 PlayerName   
 StarshipType, StarshipHealth, ShipUpgrades, CurrentPerks, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     
-EnemyShipType, EnemyShipHealth, Damage, Firepattern, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration         ...      
+EnemyShipType, EnemyShipHealth, Damage, Firepattern, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration      <br>  ...      <br>
 ProjectileType, Damage, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     ...     
 
 * To load a game the user will be able to choose between two options: new game, and load game. Load game will load the previous save file.
