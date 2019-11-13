@@ -1,15 +1,22 @@
 ![](https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/ClassDiagram.png)
 
-## ZenithGame
-The central class of the Game Model. It holds all the necessities needed to bring all the game components together.
+## World
+The central class of the Game Model. It holds and updates all the GameObjects.
 
 Variables:
 * collisionManager: handles the collisions of all GameObjects
 * gameTick: the unit of time within the game that has passed
 * objects: a list of all GameObjects currently active
+* height: the height of the playing field
+* objects: a list of active GameObjects
+* player: a reference to the current player Ship object
+* random: an instance of Random to be used by all active GameObjects
+* width: the width of the playing field
 
 Methods:
 * Update(): updates all GameObjects, checks for collisions, and increments gameTick
+* AddObject(): adds a new GameObject to the World list
+* RemoveObject(): removes a GameObject from the World list
 
 ## CollisionManager
 Holds the methods used to perform collision detection among all GameObjects. Uses quadtrees to perform recursive optimizations.
@@ -35,20 +42,6 @@ Variables:
 * b: tells if the b key is pressed
 * c: tells if the c key is pressed
 * d: tells if the d key is pressed
-
-## World
-Holds all active Zenith GameObjects and the methods used to manipulate them.
-
-Variables:
-* height: the height of the playing field
-* objects: a list of active GameObjects
-* player: a reference to the current player Ship object
-* random: an instance of Random to be used by all active GameObjects
-* width: the width of the playing field
-
-Methods:
-* AddObject(): adds a new GameObject to the World list
-* RemoveObject(): removes a GameObject from the World list
 
 ## Spawn Manager
 Controls the spawning of enemies, asteroids, and bosses.
