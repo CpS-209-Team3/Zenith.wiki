@@ -47,5 +47,5 @@ https://github.com/CpS-209-Team3/Zenith/commit/6fac781c9a6259852953df00aa79a73dc
 
 * Text file for testing
 
-Zenith.Library/Serialization/testfile.txt
+https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Serialization/testfile.txt
 
