@@ -22,7 +22,7 @@ Legend
 GAME = The name of the save file <br>
 PLYR = Player's name <br>
 LVL# = The current level of the game<br>
-LVLT = The levels base timer that dictates where the player is on the level<br>
+LVLT = The current time in the level when the player saves<br>
 SCR = The Player's current score<br>
 TYPE = The type of the object (Player star-ship, enemy star-ship, boss, projectile)<br>
 HP = The ship's current health level<br>
