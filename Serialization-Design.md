@@ -9,9 +9,28 @@ PlayerName
 LevelNumber   
 LevelBaseTimer   
 CurrentScore    
-StarshipType, StarshipHealth, ShipUpgrades, CurrentPerks, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     
-EnemyShipType, EnemyShipHealth, Damage, Firepattern, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration      <br>  ...      <br>
-ProjectileType, Damage, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     ...     
+
+TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC     
+TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC      <br>  ...      <br>
+TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC    ...      
+
+
+### Legend
+
+GAME = The name of the save file
+PLYR = Player's name
+LVL# = The current level of the game
+LVLT = The levels base timer that dictates where the player is on the level
+SCR = The Player's current score
+TYPE = The type of the object (Player star-ship, enemy star-ship, boss, projectile)
+HP = The ship's current health level
+UPGR = The object's upgrades (Damage boost, fire pattern, fire rate)
+PERK = The object's current perks (Only available for the players ship)
+XCOR = The object's current x coordinate (this will always be inside the parameters of the game screen)
+YCOR = The object's current y coordinate
+XVEL = The object's current velocity in the horizontal direction
+YVEL = The object's current velocity in the vertical direction
+XACC = The object's current acceleration in the horizontal direction
 
 * To load a game the user will be able to choose between two options: new game, and load game. Load game will load the previous save file.
 
