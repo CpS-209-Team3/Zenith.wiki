@@ -10,10 +10,9 @@ LevelNumber
 LevelBaseTimer   
 CurrentScore    
 
-TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC     
+TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC      <br> ... <br>
 TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC      <br>  ...      <br>
-TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC    ...      
-
+TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC    
 
 ### Legend
 
