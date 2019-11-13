@@ -5,10 +5,10 @@ When a player creates a new game, he/she is prompted to enter a name. This creat
 * Every time the game is saved a separate text file in the format "filename.txt" will be created. This saved text file will be in this general format:
 
 GameName   
+PlayerName   
 LevelNumber   
 LevelBaseTimer   
-CurrentScore   
-PlayerName   
+CurrentScore    
 StarshipType, StarshipHealth, ShipUpgrades, CurrentPerks, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     
 EnemyShipType, EnemyShipHealth, Damage, Firepattern, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration      <br>  ...      <br>
 ProjectileType, Damage, XCoordinate, YCoordinate, XVelocity, YVelocity, XAcceleration, YAcceleration     ...     
