@@ -19,7 +19,7 @@ Methods:
 * RemoveObject(): removes a GameObject from the World list
 
 ## CollisionManager
-Holds the methods used to perform collision detection among all GameObjects. Uses quadtrees to perform recursive optimizations.
+Holds the methods used to perform collision detection among all GameObjects. Uses quadtrees to perform optimizations.
 
 Variables:
 * didSplit: tells if the current manager's Split() method was called
