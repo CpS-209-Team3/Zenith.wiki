@@ -6,11 +6,11 @@ When a player creates a new game, he/she is prompted to enter a name. This creat
 
 * Every time the game is saved a separate text file in the format "filename.txt" will be created. This saved text file will be in this general format:
 
-GAME
-PLYR 
-LVL#
-LVLT 
-SCR
+GAME <br>
+PLYR <br>
+LVL# <br>
+LVLT <br>
+SCR <br>
 TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC      <br> ... <br>
 TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC      <br>  ...      <br>
 TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC    
