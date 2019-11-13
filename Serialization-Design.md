@@ -16,20 +16,20 @@ TYPE, HP, UPGR, PERK, XCOR, YCOR, XVEL, YVEL, XACC, YACC
 
 ### Legend
 
-GAME = The name of the save file
-PLYR = Player's name
-LVL# = The current level of the game
-LVLT = The levels base timer that dictates where the player is on the level
-SCR = The Player's current score
-TYPE = The type of the object (Player star-ship, enemy star-ship, boss, projectile)
-HP = The ship's current health level
-UPGR = The object's upgrades (Damage boost, fire pattern, fire rate)
-PERK = The object's current perks (Only available for the players ship)
-XCOR = The object's current x coordinate (this will always be inside the parameters of the game screen)
-YCOR = The object's current y coordinate
-XVEL = The object's current velocity in the horizontal direction
-YVEL = The object's current velocity in the vertical direction
-XACC = The object's current acceleration in the horizontal direction
+GAME = The name of the save file <br>
+PLYR = Player's name <br>
+LVL# = The current level of the game<br>
+LVLT = The levels base timer that dictates where the player is on the level<br>
+SCR = The Player's current score<br>
+TYPE = The type of the object (Player star-ship, enemy star-ship, boss, projectile)<br>
+HP = The ship's current health level<br>
+UPGR = The object's upgrades (Damage boost, fire pattern, fire rate)<br>
+PERK = The object's current perks (Only available for the players ship)<br>
+XCOR = The object's current x coordinate (this will always be inside the parameters of the game screen)<br>
+YCOR = The object's current y coordinate<br>
+XVEL = The object's current velocity in the horizontal direction<br>
+YVEL = The object's current velocity in the vertical direction<br>
+XACC = The object's current acceleration in the horizontal direction<br>
 
 * To load a game the user will be able to choose between two options: new game, and load game. Load game will load the previous save file.
 
