@@ -39,7 +39,7 @@ XACC = The object's current acceleration in the horizontal direction<br>
 
 * Save/Load Methods
 
-https://github.com/CpS-209-Team3/Zenith/commit/6fac781c9a6259852953df00aa79a73dcce12e05#diff-5588f295723d2f32785895ecbd4b245f
+https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Game%20Object%20Model/GameModel.cs
 
 * Unit Tests
 
