@@ -92,11 +92,18 @@ When an enemy dies, an explosion animation will play and the player's score will
 When the player dies, he will be taken to the Results Screen.
 
 ## Game Screens
-
+### Game Screen
+![demo](https://user-images.githubusercontent.com/57413093/68814492-fec4a900-0646-11ea-9126-2be8674cbece.JPG)
+This screen represents the gameplay of the game, including the ship name, score, and health.
 ### Results Screen
-
-This screen will display the results of the player's adventure: number of enemy kills, distance travelled, and the final score.
+![image](https://user-images.githubusercontent.com/57413093/68814455-e5bbf800-0646-11ea-89c1-5f117a5ba477.png)
+This screen will display the results of the player's adventure: number of enemy kills, distance travelled, and the final score. If the result includes a high score, this page will congratulate the player and notify him of his ranking.
 
 ## Timing
 
 A game tick will be measured as one unit of time in Zenith, this will in turn be 1/60 of a second.
+
+## Music
+* We plan to possibly incorporate pieces of these soundtracks.
+* [Interstellar Cornfield Chase](https://www.youtube.com/watch?v=W7m33_GiEcU)
+* [Interstellar No Time for Caution](https://www.youtube.com/watch?v=lj8Q7jZOBgg)
