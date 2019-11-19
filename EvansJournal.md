@@ -7,4 +7,4 @@
 | 11/12 | Game Specification: adding and implementing classes | 260 Minutes | 455 minutes |
 | 11/13 | Game Specification: adding and implementing classes | 135 Minutes | 590 minutes |
 | 11/18 | Solution Building Debugging | 50 Minutes | 650 minutes |
-| 11/19 | Solution Building Debugging | 150 Minutes | 800 minutes |
+| 11/19 | Solution Building Debugging | 150 Minutes | 830 minutes |
