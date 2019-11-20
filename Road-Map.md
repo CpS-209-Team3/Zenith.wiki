@@ -12,7 +12,7 @@ Due Nov. 22, 2019
 | Sound Effects | Required | Platt | Not Started |
 | Difficulty | Required | Evans | Not Started |
 | Cheat Mode | Required | Evans | Not Started |
-| Mobile Menus | Required | Platt | Not Started |
+| Mobile Menus | Required | Platt | In Progress |
 | Basic Mobile View | Required | Platt | Not Started |
 | Lasers | Required | Evans | Not Started |
 
