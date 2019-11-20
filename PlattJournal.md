@@ -9,4 +9,5 @@
 | 11/13/19 | Road Map and Design | 2 hr 10 mins |
 | 11/18/19 | High Score Implementation | 1 hr 20 mins |
 | 11/18/19 | High Scores and Mobile Menus | 1 hr 30 mins |
-| Total |  | 11 hrs 0 mins |
+| 11/18/19 | Mobile Menus and Sprites | 1 hr 30 mins |
+| Total |  | 12 hrs 30 mins |
