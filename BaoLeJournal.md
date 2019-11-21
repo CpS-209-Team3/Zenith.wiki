@@ -10,4 +10,4 @@
 | 11/19/2019 |Working on Title Screen View                |  65 Minutes  |
 | 11/19/2019 |Work: Help Screen and Revise Title Screen   |  75 Minutes  |
 ||||
-|**TOTAL TIME**|┻━┻︵ \\(°□°)/ ︵ ┻━┻|6 Hours 14 Minutes|
+|**TOTAL TIME**|┻━┻︵ \\(°□°)/ ︵ ┻━┻|6 Hours 04 Minutes|
