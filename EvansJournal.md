@@ -6,6 +6,6 @@
 | 11/11 | Worked on Game Specification and Design for the Game Object Model | 20 minutes | 195 minutes |
 | 11/12 | Game Specification: adding and implementing classes | 260 minutes | 455 minutes |
 | 11/13 | Game Specification: adding and implementing classes | 135 minutes | 590 minutes |
-| 11/18 | Solution Building Debugging | 50 minutes | 650 minutes |
-| 11/19 | Solution Building Debugging | 150 minutes | 830 minutes |
-| 11/20 | ??? | 50 minutes | 880 minutes |
+| 11/18 | Removing bugs to get the solution to build | 50 minutes | 650 minutes |
+| 11/19 | Testing different class library type | 150 minutes | 830 minutes |
+| 11/20 | Collaborating and coordinating with team to synchronize ideas | 50 minutes | 880 minutes |
