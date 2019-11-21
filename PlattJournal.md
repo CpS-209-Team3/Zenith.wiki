@@ -10,4 +10,5 @@
 | 11/18/19 | High Score Implementation | 1 hr 20 mins |
 | 11/18/19 | High Scores and Mobile Menus | 1 hr 30 mins |
 | 11/18/19 | Mobile Menus and Sprites | 1 hr 30 mins |
-| Total |  | 12 hrs 30 mins |
+| 11/18/19 | HighScores Tests Now Pass | 50 mins |
+| Total |  | 13 hrs 20 mins |
