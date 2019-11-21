@@ -3,17 +3,17 @@ Due Nov. 22, 2019
 
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
-| Title Screen | Required | Le | Not Started |
-| Help Screen | Required | Le | Not Started |
-| Credits Screen | Required | Le | Not Started |
-| Gameplay with Basic Enemy | Required | Evans | Not Started |
-| Save/Load | Required | Gonzales | Not Started |
+| Title Screen | Required | Le | Complete |
+| Help Screen | Required | Le | In Progress |
+| Credits Screen | Required | Le | In Progress |
+| Gameplay with Basic Enemy | Required | Evans | In Progress |
+| Save/Load | Required | Gonzales | In Progress |
 | New High Score Screen | Required | Le | Not Started |
 | Sound Effects | Required | Platt | Not Started |
 | Difficulty | Required | Evans | Not Started |
 | Cheat Mode | Required | Evans | Not Started |
 | Mobile Menus | Required | Platt | In Progress |
-| Basic Mobile View | Required | Platt | Not Started |
+| Basic Mobile View | Required | Platt | In Progress |
 | Lasers | Required | Evans | Not Started |
 
 ## Beta
