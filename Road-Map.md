@@ -7,7 +7,7 @@ Due Nov. 22, 2019
 | Help Screen | Required | Le | In Progress |
 | Credits Screen | Required | Le | In Progress |
 | Gameplay with Basic Enemy | Required | Evans | In Progress |
-| Save/Load | Required | Gonzales | In Progress |
+| Save/Load | Required | Gonzales | Finished |
 | New High Score Screen | Required | Le | Not Started |
 | Sound Effects | Required | Platt | Not Started |
 | Difficulty | Required | Evans | Not Started |
