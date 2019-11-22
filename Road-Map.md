@@ -6,15 +6,15 @@ Due Nov. 22, 2019
 | Title Screen | Required | Le | Complete |
 | Help Screen | Required | Le | In Progress |
 | Credits Screen | Required | Le | In Progress |
-| Gameplay with Basic Enemy | Required | Evans | In Progress |
+| Gameplay with Basic Enemy | Required | Evans | Completed |
 | Save/Load | Required | Gonzales | Finished |
 | New High Score Screen | Required | Le | Not Started |
 | Sound Effects | Required | Platt | Not Started |
-| Difficulty | Required | Evans | Not Started |
-| Cheat Mode | Required | Evans | Not Started |
+| Difficulty | Required | Evans | Completed |
+| Cheat Mode | Required | Evans | Completed |
 | Mobile Menus | Required | Platt | In Progress |
 | Basic Mobile View | Required | Platt | In Progress |
-| Lasers | Required | Evans | Not Started |
+| Lasers | Required | Evans | Completed |
 
 ## Beta
 Due Dec. 6, 2019
