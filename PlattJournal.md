@@ -8,7 +8,8 @@
 | 11/12/19 | Road Map and Sprites | 1 hr |
 | 11/13/19 | Road Map and Design | 2 hr 10 mins |
 | 11/18/19 | High Score Implementation | 1 hr 20 mins |
-| 11/18/19 | High Scores and Mobile Menus | 1 hr 30 mins |
-| 11/18/19 | Mobile Menus and Sprites | 1 hr 30 mins |
-| 11/18/19 | HighScores Tests Now Pass | 50 mins |
-| Total |  | 13 hrs 20 mins |
+| 11/19/19 | High Scores and Mobile Menus | 1 hr 30 mins |
+| 11/20/19 | Mobile Menus and Sprites | 1 hr 30 mins |
+| 11/20/19 | HighScores Tests Now Pass | 50 mins |
+| 11/21/19 | Mobile Menus and Debug | 3 hrs 10 mins |
+| Total |  | 16 hrs 30 mins |
