@@ -9,3 +9,4 @@
 | 11/18 | Removing bugs to get the solution to build | 50 minutes | 650 minutes |
 | 11/19 | Testing different class library type | 150 minutes | 830 minutes |
 | 11/20 | Collaborating and coordinating with team to synchronize ideas | 50 minutes | 880 minutes |
+| 11/21 | Working on user input, animations, collisions, and lasers | 360 minutes | 1240 minutes |
