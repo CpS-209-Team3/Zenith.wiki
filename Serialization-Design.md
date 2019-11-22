@@ -11,7 +11,7 @@ PLYR <br>
 LVLT <br>
 LVL# <br>
 SCR <br>
-TYPE, COL, POS, VEL, SIZE, DSTR, ISPL, HP, RT, BD, LSRD, ACCR, LSRS   <br> ... <br>
+TYPE, COL, POS, VEL, SIZE, DSTR, HP, RT, FR, BD, LSRD, ACCR, LSRS   <br> ... <br>
 TYPE, COL, POS, VEL, SIZE, DSTR, ISPL, DMG   <br> ... <br>
 TYPE, COL, POS, VEL, SIZE, DSTR <br> ... <br> 
 
@@ -28,9 +28,9 @@ POS = A vector that represents the objects' X and Y location <br>
 VEL = A vector representing the objects' X and Y direction and speed <br>
 SIZE = A vector that represents the objects' X and Y dimensions in space <br>
 DSTR = A true or false variable that tells whether the object has been destroyed yet <br>
-ISPL = A Boolean variable that represents whether the ship belongs to the player <br> 
 HP = The ship's current health level<br>
-RT = The ships reloadTime<br>
+RT = The ships reload time<br>
+FR = The ships current rate of fire <br>
 BD = The damage a ship will do to another object if they collide<br>
 LSRD = The damage that the ship's lasers inflict<br>
 ACCR = The ship's accuracy<br>
