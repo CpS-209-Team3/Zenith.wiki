@@ -6,7 +6,7 @@
 | 11/05/2019 |Brainstorm about game idea, game play, genre|  50 Minutes  |
 | 11/05/2019 |Discussion about game play, easter egg, view|  30 Minutes  |
 | 11/06/2019 |Game feature discussion, difficult          |  10 Minutes  |
-||**\_+\*\*\*\*+\_Team 3\_+\*\*\*\*+\_**||
+||**\_+\*\*\*\*+\_ Team 3 \_+\*\*\*\*+\_**||
 | 11/08/2019 |Work: on wiki page, journal                 |  50 Minutes  |
 | 11/13/2019 |Work: on HighScore code design              |  84 Minutes  |
 | 11/19/2019 |Work: on Title Screen View                  |  65 Minutes  |
