@@ -10,5 +10,6 @@
 | 11/19/2019 |Working on Title Screen View                |  65 Minutes  |
 | 11/19/2019 |Work: Help Screen and Revise Title Screen   |  75 Minutes  |
 | 11/21/2019 |Work: About, Credits, Help Pages            |  70 Minutes  |
+| 11/22/2019 |Fix: Back Button, Main Menu Appearance      |  180 Minutes |
 ||||
-|**TOTAL TIME**|┻━┻︵ \\(°□°)/ ︵ ┻━┻|7 Hours 14 Minutes|
+|**TOTAL TIME**|┻━┻︵ \\(°□°)/ ︵ ┻━┻|10 Hours 14 Minutes|
