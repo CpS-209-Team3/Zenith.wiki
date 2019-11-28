@@ -10,5 +10,6 @@
 | 11/19 | Testing different class library type | 150 minutes | 830 minutes |
 | 11/20 | Collaborating and coordinating with team to synchronize ideas | 50 minutes | 880 minutes |
 | 11/21 | Working on user input, animations, collisions, and lasers | 360 minutes | 1240 minutes |
+| 11/27 | Improved collisions, all enemy implementations | 181 minutes | 1421 minutes |
 
-Total Time: 20 hours 40 minutes
+Total Time: 23 hours 41 minutes
