@@ -21,17 +21,17 @@ Due Dec. 6, 2019
 
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
-| Collisions (Lasers and Ships) | Required | Evans | Not Started |
+| Collisions (Lasers and Ships) | Required | Evans | Completed |
 | Distinct Levels | Optional | Gonzales | Not Started |
 | Pause Screen | Required | Le and Gonzales | Not Started |
-| Multiple Enemies | Optional | Evans | Not Started |
+| Multiple Enemies | Optional | Evans | Completed |
 | Multiple Ship Options | Optional | Platt | Not Started |
 | Mobile View To Date | Required | Platt | Not Started |
 | In Game PowerUps | Optional | Evans | Not Started |
 | Currency with Shop Between Levels | Optional | Le | Not Started |
-| Enemy Implementations | Required | Evans | Not Started |
+| Enemy Implementations | Required | Evans | Completed |
 | Boss Implementations | Required | Evans | Not Started |
-| Asteroids | Required | Evans | Not Started |
+| Asteroids | Required | Evans | Completed |
 
 ## Release Candidate
 Due Dec. 9, 2019
