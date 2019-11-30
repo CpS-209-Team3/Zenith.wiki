@@ -12,4 +12,6 @@
 | 11/20/19 | Mobile Menus and Sprites | 1 hr 30 mins |
 | 11/20/19 | HighScores Tests Now Pass | 50 mins |
 | 11/21/19 | Mobile Menus and Debug | 2 hrs 30 mins |
-| Total |  | 15 hrs 50 mins |
+| 11/22/19 | Mobile Menus, Alpha Prep | 1 hrs 30 mins |
+| 11/30/19 | Sprites, Gameplay Location Transfer | 1 hrs 30 mins |
+| Total |  | 18 hrs 50 mins |
