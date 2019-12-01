@@ -12,5 +12,6 @@
 | 11/21 | Working on user input, animations, collisions, and lasers | 360 minutes | 1240 minutes |
 | 11/27 | Improved collisions, all enemy implementations | 181 minutes | 1421 minutes |
 | 11/28 | Boss 1 implementation and added Cannon class | 217 minutes | 1638 minutes |
+| 12/1  | Finished Sprite.cs for Xamarin Forms | 18 minutes | 1656 minutes |
 
-Total Time: 27 hours 18 minutes
+Total Time: 27 hours 36 minutes
