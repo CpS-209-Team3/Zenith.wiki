@@ -13,5 +13,7 @@
 | 11/27 | Improved collisions, all enemy implementations | 181 minutes | 1421 minutes |
 | 11/28 | Boss 1 implementation and added Cannon class | 217 minutes | 1638 minutes |
 | 12/1  | Finished Sprite.cs for Xamarin Forms | 18 minutes | 1656 minutes |
+| 12/2 | Collaborated with team to fix bugs. | 50 minutes |  |
+| 12/3 | Fixing file directory issues and collaborating with team to fix issues. | 80 minutes |  |
 
 Total Time: 27 hours 36 minutes
