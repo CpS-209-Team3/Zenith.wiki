@@ -14,5 +14,5 @@
 | 11/21/2019 |Work: About, Credits, Help Pages                                    |  70 Minutes  |
 | 11/22/2019 |Fix: Back Button, Main Menu Appearance                              |  180 Minutes |
 | 12/02/2019 |Work: High Score Page, Pause popup, Modify Help Screen              |  330 Minutes |
-||||
-|**TOTAL TIME**|                      ┻━┻︵ \\(°□°)/ ︵ ┻━┻                      |15 Hours 44 Minutes|
+| 12/03/2019 |Fix & Work: Modify Pause Popup, Pause now popup on screen           |  90 Minutes  |
+|**TOTAL TIME**|                      ┻━┻︵ \\(°□°)/ ︵ ┻━┻                      |17 Hours 14 Minutes|
