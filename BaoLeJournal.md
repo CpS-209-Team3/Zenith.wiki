@@ -1,17 +1,18 @@
 # BaoLe-Journal
 
-|    Date    |                      Task                  |  Time Spent  |
-|:----------:|--------------------------------------------|--------------|
+|    Date    |                                Task                                |  Time Spent  |
+|:----------:|--------------------------------------------------------------------|--------------|
 ||~Team 1~||
-| 11/05/2019 |Brainstorm about game idea, game play, genre|  50 Minutes  |
-| 11/05/2019 |Discussion about game play, easter egg, view|  30 Minutes  |
-| 11/06/2019 |Game feature discussion, difficult          |  10 Minutes  |
+| 11/05/2019 |Brainstorm about game idea, game play, genre                        |  50 Minutes  |
+| 11/05/2019 |Discussion about game play, easter egg, view                        |  30 Minutes  |
+| 11/06/2019 |Game feature discussion, difficult                                  |  10 Minutes  |
 ||**\_+\*\*\*\*+\_ Team 3 \_+\*\*\*\*+\_**||
-| 11/08/2019 |Work: on wiki page, journal                 |  50 Minutes  |
-| 11/13/2019 |Work: on HighScore code design              |  84 Minutes  |
-| 11/19/2019 |Work: on Title Screen View                  |  65 Minutes  |
-| 11/19/2019 |Work: Help Screen and Revise Title Screen   |  75 Minutes  |
-| 11/21/2019 |Work: About, Credits, Help Pages            |  70 Minutes  |
-| 11/22/2019 |Fix: Back Button, Main Menu Appearance      |  180 Minutes |
+| 11/08/2019 |Work: on wiki page, journal                                         |  50 Minutes  |
+| 11/13/2019 |Work: on HighScore code design                                      |  84 Minutes  |
+| 11/19/2019 |Work: on Title Screen View                                          |  65 Minutes  |
+| 11/19/2019 |Work: Help Screen and Revise Title Screen                           |  75 Minutes  |
+| 11/21/2019 |Work: About, Credits, Help Pages                                    |  70 Minutes  |
+| 11/22/2019 |Fix: Back Button, Main Menu Appearance                              |  180 Minutes |
+| 12/02/2019 |Work: High Score Page, Pause popup, Modify Help Screen              |  330 Minutes |
 ||||
-|**TOTAL TIME**|┻━┻︵ \\(°□°)/ ︵ ┻━┻|10 Hours 14 Minutes|
+|**TOTAL TIME**|                      ┻━┻︵ \\(°□°)/ ︵ ┻━┻                      |15 Hours 44 Minutes|
