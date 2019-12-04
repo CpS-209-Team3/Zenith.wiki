@@ -8,7 +8,7 @@ Due Nov. 22, 2019
 | Credits Screen | Required | Le | In Progress |
 | Gameplay with Basic Enemy | Required | Evans | Completed |
 | Save/Load | Required | Gonzales | In Progress |
-| New High Score Screen | Required | Le | Not Started |
+| New High Score Screen | Required | Le | In Progress |
 | Sound Effects | Required | Platt | Not Started |
 | Difficulty | Required | Evans | Completed |
 | Cheat Mode | Required | Evans | Completed |
@@ -23,7 +23,7 @@ Due Dec. 6, 2019
 | :------------- | :---------- | :----------- | :----------- |
 | Collisions (Lasers and Ships) | Required | Evans | Completed |
 | Distinct Levels | Optional | Gonzales | Not Started |
-| Pause Screen | Required | Le and Gonzales | Not Started |
+| Pause Screen | Required | Le and Gonzales | In Progress |
 | Multiple Enemies | Optional | Evans | Completed |
 | Multiple Ship Options | Optional | Platt | Not Started |
 | Mobile View To Date | Required | Platt | Not Started |
