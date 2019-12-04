@@ -14,4 +14,7 @@
 | 11/21/19 | Mobile Menus and Debug | 2 hrs 30 mins |
 | 11/22/19 | Mobile Menus, Alpha Prep | 1 hrs 30 mins |
 | 11/30/19 | Sprites, Gameplay Location Transfer | 1 hrs 30 mins |
-| Total |  | 18 hrs 50 mins |
+| 12/2/19 | Sprites, Pause Menu | 2 hrs |
+| 12/3/19 | Sprites, Gameplay Controls | 5 hrs |
+| 12/4/19 | Sprites, Mobile Gameplay | 2 hours |
+| Total |  | 27 hrs 50 mins |
