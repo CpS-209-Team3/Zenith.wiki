@@ -16,5 +16,6 @@
 | 11/30/19 | Sprites, Gameplay Location Transfer | 1 hrs 30 mins |
 | 12/2/19 | Sprites, Pause Menu | 2 hrs |
 | 12/3/19 | Sprites, Gameplay Controls | 5 hrs |
-| 12/4/19 | Sprites, Mobile Gameplay | 2 hours |
-| Total |  | 27 hrs 50 mins |
+| 12/4/19 | Sprites, Mobile Gameplay | 3 hours 30 mins |
+| 12/5/19 | High Score, Mobile Gameplay | 30 mins |
+| Total |  | 29 hrs 50 mins |
