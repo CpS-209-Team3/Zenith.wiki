@@ -13,7 +13,7 @@ Due Nov. 22, 2019
 | Difficulty | Required | Evans | Completed |
 | Cheat Mode | Required | Evans | Completed |
 | Mobile Menus | Required | Platt | In Progress |
-| Basic Mobile View | Required | Platt | In Progress |
+| Basic Mobile View | Required | Platt | Completed |
 | Lasers | Required | Evans | Completed |
 
 ## Beta
@@ -26,7 +26,7 @@ Due Dec. 6, 2019
 | Pause Screen | Required | Le and Gonzales | In Progress |
 | Multiple Enemies | Optional | Evans | Completed |
 | Multiple Ship Options | Optional | Platt | Not Started |
-| Mobile View To Date | Required | Platt | Not Started |
+| Mobile View To Date | Required | Platt | In Progress |
 | In Game PowerUps | Optional | Evans | Not Started |
 | Currency with Shop Between Levels | Optional | Le | Not Started |
 | Enemy Implementations | Required | Evans | Completed |
