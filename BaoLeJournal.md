@@ -20,6 +20,6 @@
 | 12/05/2019 |Fix: some typos, wrong name                                                             |  30 Minutes  |
 | 12/05/2019 |Work: Modify Game Screen (Add Health Bar, Name, Score)                                  |  30 Minutes  |
 | 12/05/2019 |Work: Modify Shop (Items Button, Highlight color if chose, Buy Button[not code yet])    |  90 Minutes  |
-| 12/06/2019 |Fix: How Popup looks and the place it appear                                            |  60 Minutes  |
+| 12/06/2019 |Fix: How Popup looks and the place it appears                                           |  60 Minutes  |
 ||||
 |**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |23 Hours 44 Minutes|
