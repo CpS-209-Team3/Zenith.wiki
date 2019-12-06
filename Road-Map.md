@@ -5,14 +5,14 @@ Due Nov. 22, 2019
 | :------------- | :---------- | :----------- | :----------- |
 | Title Screen | Required | Le | Complete |
 | Help Screen | Required | Le | In Progress |
-| Credits Screen | Required | Le | In Progress |
+| Credits Screen | Required | Le | Complete |
 | Gameplay with Basic Enemy | Required | Evans | Completed |
 | Save/Load | Required | Gonzales | In Progress |
-| New High Score Screen | Required | Le | In Progress |
+| New High Score Screen | Required | Le | Completed |
 | Sound Effects | Required | Platt | Not Started |
 | Difficulty | Required | Evans | Completed |
 | Cheat Mode | Required | Evans | Completed |
-| Mobile Menus | Required | Platt | In Progress |
+| Mobile Menus | Required | Platt | Completed |
 | Basic Mobile View | Required | Platt | Completed |
 | Lasers | Required | Evans | Completed |
 
