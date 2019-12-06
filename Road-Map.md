@@ -3,8 +3,8 @@ Due Nov. 22, 2019
 
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
-| Title Screen | Required | Le | Complete |
-| Credits Screen | Required | Le | Complete |
+| Title Screen | Required | Le | Completed |
+| Credits Screen | Required | Le | Completed |
 | Gameplay with Basic Enemy | Required | Evans | Completed |
 | Save/Load | Required | Gonzales | Completed |
 | New High Score Screen | Required | Le | Completed |
@@ -21,7 +21,7 @@ Due Dec. 6, 2019
 | :------------- | :---------- | :----------- | :----------- |
 | Collisions (Lasers and Ships) | Required | Evans | Completed |
 | Distinct Waves | Optional | Gonzales | Completed |
-| Pause Screen | Required | Le and Gonzales | Complete |
+| Pause Screen | Required | Le and Gonzales | Completed |
 | Multiple Enemies | Optional | Evans | Completed |
 | Mobile View To Date | Required | Platt | Completed |
 | Enemy Implementations | Required | Evans | Completed |
