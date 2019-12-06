@@ -19,5 +19,6 @@
 | 12/04/2019 |Work: Main Menu Difficult drop down                                                     |  90 Minutes  |
 | 12/05/2019 |Fix: some typos, wrong name                                                             |  30 Minutes  |
 | 12/05/2019 |Work: Modify Game Screen (Add Health Bar, Name, Score)                                  |  30 Minutes  |
+| 12/05/2019 |Work: Modify Shop (Items Button, Highlight color if chose, Buy Button[not code yet])    |  90 Minutes  |
 ||||
-|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |21 Hours 14 Minutes|
+|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |22 Hours 44 Minutes|
