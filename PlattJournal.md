@@ -18,4 +18,5 @@
 | 12/3/19 | Sprites, Gameplay Controls | 5 hrs |
 | 12/4/19 | Sprites, Mobile Gameplay | 3 hours 30 mins |
 | 12/5/19 | High Score, Mobile Gameplay | 1 hour 30 mins |
-| Total |  | 30 hrs 50 mins |
+| 12/6/19 | Scoring, Sound Effects, Mobile Gameplay | 3 hours |
+| Total |  | 33 hrs 50 mins |
