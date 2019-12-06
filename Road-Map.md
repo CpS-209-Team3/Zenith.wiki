@@ -30,7 +30,7 @@ Due Dec. 6, 2019
 | In Game PowerUps | Optional | Evans | Not Started |
 | Currency with Shop Between Levels | Optional | Le | Not Started |
 | Enemy Implementations | Required | Evans | Completed |
-| Boss Implementations | Required | Evans | In Progress |
+| Boss Implementations | Required | Evans | Completed |
 | Asteroids | Required | Evans | Completed |
 
 ## Release Candidate
