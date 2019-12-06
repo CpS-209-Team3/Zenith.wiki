@@ -17,5 +17,6 @@
 | 12/03/2019 |Fix & Work: Modify Pause Popup, Pause now popup on screen, Modify High Score Screen     |  110 Minutes |
 | 12/03/2019 |Work: New High Score Popup, Started Shop                                                |  70 Minutes  |
 | 12/04/2019 |Work: Main Menu Difficult drop down                                                     |  90 Minutes  |
+| 12/05/2019 |Fix: some typos, wrong name                                                             |  30 Minutes  |
 ||||
-|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |20 Hours 14 Minutes|
+|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |20 Hours 44 Minutes|
