@@ -14,4 +14,7 @@
 | 11/26/19| Started work on level design | 2 hrs |
 | 11/26/19| Met with Caedmon to talk about level design and variables. Decided to rework serialization and level design | 2 hrs |
 | 11/29/19| Worked on fixing Serialization and getting working buttons for load and save | 2 hrs |
-| 11/22/19| Total time spent: | 16 hrs |
+| 12/2/19| Debugging | 4 hrs | 
+| 12/4/19| Debugging and finishing level design | 4 hrs |
+| 12/6/19| Collaborating and debugging with teammates | 6 hrs |
+| 11/22/19| Total time spent: | 36 hrs |
