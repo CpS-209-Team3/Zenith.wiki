@@ -11,4 +11,7 @@
 | 11/20/19| More debugging, rewrote part of the serialization and deserialization for Ship.cs | 1 hrs |
 | 11/21/19| Began debugging the unit tests so that they would run and pass | 2 hrs |
 | 11/22/19| Rewrote Serialization design and update journal to match what I changed | 1 hrs |
+| 11/26/19| Started work on level design | 2 hrs |
+| 11/26/19| Met with Caedmon to talk about level design and variables. Decided to rework serialization and level design | 2 hrs |
+| 11/29/19| Worked on fixing Serialization and getting working buttons for load and save | 2 hrs |
 | 11/22/19| Total time spent: | 16 hrs |
