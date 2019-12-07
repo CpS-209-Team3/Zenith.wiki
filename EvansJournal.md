@@ -17,5 +17,6 @@
 | 12/3 | Fixing file directory issues and collaborating with team to fix issues. | 80 minutes | 1786 minutes |
 | 12/4 | Collaborating and discussing future plans with teammates | 60 minutes | 1846 minutes |
 | 12/5 | Implemented Boss2, Boss3, Boss4, and Boss5 | 231 minutes | 2077 minutes |
+| 12/6 | Collaborated with teammates and fixed bugs relating to collision detection | 203 minutes | 2280 minutes |
 
-Total Time: 34 hours 37 minutes
+Total Time: 38 hours 0 minutes
