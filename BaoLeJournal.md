@@ -22,5 +22,6 @@
 | 12/05/2019 |Work: Modify Shop (Items Button, Highlight color if chose, Buy Button[not code yet])    |  90 Minutes  |
 | 12/06/2019 |Fix: How Popup looks and the place it appears                                           |  60 Minutes  |
 | 12/06/2019 |Fix: Popup_Pause Buttons(continue, save, main menu), Health Bar                         |  180 Minutes |
+| 12/09/2019 |Work: Help Screen, Load Game(little bit), Some name changes, Shop(little), Popup: End   |  150 Minutes |
 ||||
-|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |26 Hours 44 Minutes|
+|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |29 Hours 14 Minutes|
