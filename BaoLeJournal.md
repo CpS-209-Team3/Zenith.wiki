@@ -26,4 +26,4 @@
 | 12/09/2019 |Work: Shop View, Buy Button, Choose Item.                                               |  150 Minutes |
 | 12/09/2019 |Work: Help Screen(little), End Game popup,High Score, ~SHOP~ R.I.P never forget         |  120 Minutes |
 ||||
-|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |31 Hours 44 Minutes|
+|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |33 Hours 44 Minutes|
