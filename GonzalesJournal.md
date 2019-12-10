@@ -17,4 +17,6 @@
 | 12/2/19| Debugging | 4 hrs | 
 | 12/4/19| Debugging and finishing level design | 4 hrs |
 | 12/6/19| Collaborating and debugging with teammates | 6 hrs |
-| 11/22/19| Total time spent: | 36 hrs |
+| 12/8/19| Debugging and working on the desktop view | 4 hrs |
+| 12/9/19| More debugging! new problems with pulls | 5 hrs |
+| | Total time spent: | 45 hrs |
