@@ -23,6 +23,6 @@
 | 12/06/2019 |Fix: How Popup looks and the place it appears                                           |  60 Minutes  |
 | 12/06/2019 |Fix: Popup_Pause Buttons(continue, save, main menu), Health Bar                         |  180 Minutes |
 | 12/09/2019 |Work: Help Screen, Load Game(little bit), Some name changes, Shop(little), Popup: End   |  150 Minutes |
-| 12/09/2019 |Work: Shop View, Buy Button, Choose Item.                                               |  120 Minutes |
+| 12/09/2019 |Work: Shop View, Buy Button, Choose Item.                                               |  150 Minutes |
 ||||
-|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |31 Hours 14 Minutes|
+|**TOTAL TIME**|                            ┻━┻︵ \\(°□°)/ ︵ ┻━┻                                |31 Hours 44 Minutes|
