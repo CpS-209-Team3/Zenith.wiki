@@ -18,5 +18,7 @@
 | 12/4 | Collaborating and discussing future plans with teammates | 60 minutes | 1846 minutes |
 | 12/5 | Implemented Boss2, Boss3, Boss4, and Boss5 | 231 minutes | 2077 minutes |
 | 12/6 | Collaborated with teammates and fixed bugs relating to collision detection | 263 minutes | 2340 minutes |
+| 12/9 | Collaborated with teammates working on fixing errors | 50 minutes | 2390 minutes |
+| 12/10 | Added comments to code and reorganized Boss5 OnDeath initializing | 264 minutes | 2654 minutes |
 
-Total Time: 39 hours 0 minutes
+Total Time: 44 hours 14 minutes
