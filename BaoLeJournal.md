@@ -26,5 +26,5 @@
 | 12/09/2019 |Work: Shop View, Buy Button, Choose Item.                                               |  150 Minutes |
 | 12/09/2019 |Work: Help Screen(little), End Game popup,High Score, ~SHOP~ R.I.P never forget         |  120 Minutes |
 | 12/11/2019 |Fix: Game Over (Save/Load disabled), Credits + Discussed About Bugs                     |  120 Minutes |
-||||
-|**TOTAL TIME**|            F̶L̷̡̙͔̿͗I̷̳̯̖̍̂P̵̤̟͘͘ ̸̱́̐̕ A̴̟̮͌͊L̶̖̰͛̉L̸͕̤͛̚ ̴̨͉͑͋  ┻━┻︵ \\(°□°)/ ︵ ┻━┻ T̵̫̫̩͗Ḩ̴͖̲̽̍Ȩ̴̹̎̈́͆ ̸̫̲̃̇ T̸̯̬̓Â̶B̷̫̚Ļ̸͍̲̔̉͛Ḙ̶̟͈͆S̵̰̏̔̕                        |35 Hours 44 Minutes|
+| 12/11/2019 |Edit: Some Headers and Comments in Desktop View                                         |  45 Minutes  |
+|**TOTAL TIME**|            F̶L̷̡̙͔̿͗I̷̳̯̖̍̂P̵̤̟͘͘ ̸̱́̐̕ A̴̟̮͌͊L̶̖̰͛̉L̸͕̤͛̚ ̴̨͉͑͋  ┻━┻︵ \\(°□°)/ ︵ ┻━┻ T̵̫̫̩͗Ḩ̴͖̲̽̍Ȩ̴̹̎̈́͆ ̸̫̲̃̇ T̸̯̬̓Â̶B̷̫̚Ļ̸͍̲̔̉͛Ḙ̶̟͈͆S̵̰̏̔̕                        |36 Hours 29 Minutes|
