@@ -1,4 +1,4 @@
-![](https://github.com/CpS-209-Team3/Zenith/blob/master/titlescreen.png)
+![titlescreen](https://github.com/CpS-209-Team3/Zenith/blob/master/titlescreen.png)
 
 Welcome to the Zenith Wiki!
 
