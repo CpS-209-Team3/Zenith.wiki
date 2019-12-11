@@ -37,14 +37,14 @@ This enemy will shoot lasers at the player every 120 game ticks. It will attempt
 ### Boss #3 
 ![large_grey_02](https://user-images.githubusercontent.com/57413093/68801262-b945b300-0629-11ea-9310-693904180fdb.png)
 
-* This bosses will also sway up and down and has a longer reload time. But its laser is continuous and also performs more damage. So it basically “charges up” before shooting.
+* This boss will also sway up and down, but its laser is continuous and it has a longer reload time than the others. So it basically “charges up” before shooting.
 * Laser damage: (60 * difficulty) points.
 * Reload time (game ticks): 300
 
 ### Boss #4 
 ![large_red_01](https://user-images.githubusercontent.com/57413093/68801265-b945b300-0629-11ea-82c0-bfcadeeeab8c.png)
 
-* At certain points while fighting the boss, it will try to ram the player by hovering over the player and then it will try to ram the player.
+* This boss will also sway up and down vertically. At certain points while fighting the boss, it will try to ram the player by hovering on the left before accelerating towards the player.
 * Laser damage: (160 * difficulty) points.
 * Reload time (game ticks): 100
 
@@ -64,6 +64,10 @@ This enemy will shoot lasers at the player every 120 game ticks. It will attempt
 ![asteroid1resize](https://user-images.githubusercontent.com/57413093/68802580-3114dd00-062c-11ea-8121-a8c2b7d0eaf8.png)
 
 Asteroids are slow-moving rocks that will cause damage to the player and enemy ships. The amount of damage taken will be 20 points. Whenever a collision between an asteroid and a ship occurs, the asteroid will take damage until it loses all its health.
+
+### Sensors
+
+Sensors are invisible objects that will allow ships to sense objects that within a certain proximity and react to those objects before colliding with them.
 
 ### Controls
 
