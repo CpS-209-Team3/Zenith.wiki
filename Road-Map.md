@@ -34,13 +34,12 @@ Due Dec. 9, 2019
 
 | Name | Type | Developer | Status |
 | :------------- | :---------- | :----------- | :----------- |
-| Background Music | Optional | Platt | Not Started |
-| Parallax Scrolling/Changing Background | Optional | Evans | Not Started |
-| Easter Eggs | Optional | Gonzales | Not Started |
 | Sound Effects | Required | Platt | Completed |
-| In Game PowerUps | Optional | Evans | Not Started |
-| Currency with Shop Between Levels | Optional | Le | Not Started |
-| Multiple Ship Options | Optional | Platt | Not Started |
+
+## Final Release
+Due Dec. 11, 2019
+
+No new features were implemented.
 
 ## Key Responsibilities
 * Caedmon Evans - Game Model
