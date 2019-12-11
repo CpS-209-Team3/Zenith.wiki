@@ -22,4 +22,5 @@
 | 12/7/19 | Mobile Sprites and Cheat Mode, Mobile Margins | 5 hours |
 | 12/8/19 | Background, Explosions | 2 hours |
 | 12/9/19 | Sound Effects, Animations(Failed), Powerups(Failed) | 5 hours |
-| Total |  | 45 hrs 50 mins |
+| 12/10/19 | Mobile visual bugs fixed. Attempts at debugging high scores and sprite entry for mobile | 5 hours 30 mins |
+| Total |  | 51 hrs 20 mins |
