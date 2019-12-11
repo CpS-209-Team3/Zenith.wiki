@@ -1,4 +1,4 @@
-![](https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/ClassDiagram.png)
+![](https://github.com/CpS-209-Team3/Zenith/blob/master/ClassDiagram.png)
 
 ## World
 The central class of the Game Model. It holds and updates all the GameObjects.
