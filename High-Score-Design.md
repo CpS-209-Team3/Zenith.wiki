@@ -17,8 +17,8 @@
 
 ## High Score Screens Concept
 * New High Score Screen
-![IMG_3054](https://user-images.githubusercontent.com/57413093/68703093-e6c22c00-0557-11ea-8fc2-cf7416b14dab.jpg)
+![2019-12-11](https://user-images.githubusercontent.com/57413093/70666005-c3180180-1c3b-11ea-8fce-50242dd594ba.png)
 
 * High Scores Screen
-![IMG_3055](https://user-images.githubusercontent.com/57413093/68703102-e9248600-0557-11ea-9159-d7e84150a9f4.jpg)
+![2019-12-11 (4)](https://user-images.githubusercontent.com/57413093/70666518-cb247100-1c3c-11ea-9f7b-a8ad90ae841b.png)
 
