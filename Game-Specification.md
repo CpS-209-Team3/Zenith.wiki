@@ -109,7 +109,7 @@ A game tick will be measured as one unit of time in Zenith, this will in turn be
 
 ### Game Screen
 
-![demo](https://user-images.githubusercontent.com/57413093/68814492-fec4a900-0646-11ea-9126-2be8674cbece.JPG)
+![2019-12-11 (2)](https://user-images.githubusercontent.com/57413093/70666363-7254d880-1c3c-11ea-996b-a1d756d4abb4.png)
 This screen represents the gameplay of the game, including the ship name, score, and health.
 
 ### Results Screen
