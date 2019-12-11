@@ -1,3 +1,5 @@
+![](https://github.com/CpS-209-Team3/Zenith/blob/master/titlescreen.png)
+
 Welcome to the Zenith Wiki!
 
 [Game Specifications](https://github.com/CpS-209-Team3/Zenith/wiki/Game-Specification)
