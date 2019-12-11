@@ -73,6 +73,10 @@ Sensors are invisible objects that will allow ships to sense objects that within
 
 The up, down, left, and right arrows to accelerate the player’s character in the direction of the arrow. Each button will add 2000 units of force every game tick. Letting go of both the up and down arrows will decelerate the ship vertically by 97% per game tick. Letting go of both the left and right arrows will decelerate the ship horizontally by 97% per game tick.
 
+Pressing 's' on the keyboard will save the current state of the game.
+
+Pressing 'l' on the keyboard will load the saved state of the game.
+
 ### Scoring
 
 Whenever an enemy ship or asteroid is destroyed, the point value of that ship will be added to the player's score. At the end of the game, there will be a time bonus (or penalty) that will be added to the player's score. It is computed like this: 54000 - (game ticks passed)
