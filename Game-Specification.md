@@ -1,5 +1,5 @@
 ### The Player
-![red_06](https://user-images.githubusercontent.com/57413093/68801497-34a76480-062a-11ea-82a4-df7c5e571dc2.png) ![green_06](https://user-images.githubusercontent.com/57413093/68801498-34a76480-062a-11ea-964b-8e8edbad588f.png) ![metalic_02](https://user-images.githubusercontent.com/57413093/68801500-353ffb00-062a-11ea-9ef2-9c668e6365b3.png) ![orange_05](https://user-images.githubusercontent.com/57413093/68801501-353ffb00-062a-11ea-8ca2-cc9fe3f99e89.png) ![purple_01](https://user-images.githubusercontent.com/57413093/68801502-353ffb00-062a-11ea-9f51-8b972780e033.png)
+![blue_01](https://user-images.githubusercontent.com/57413093/70666042-dcb94900-1c3b-11ea-95b9-9ad69d90e784.png)
 
 The player will control his ship to avoid enemy attacks. The player will have 1000 points of health and will be able will lose health whenever he or she collides with an enemy ship, laser, or asteroid. The amount of health lost by collision will be determined by the enemy's bodyDamage variable.
 
@@ -113,6 +113,6 @@ A game tick will be measured as one unit of time in Zenith, this will in turn be
 This screen represents the gameplay of the game, including the ship name, score, and health.
 
 ### Results Screen
-![image](https://user-images.githubusercontent.com/57413093/68814455-e5bbf800-0646-11ea-89c1-5f117a5ba477.png)
+![2019-12-11](https://user-images.githubusercontent.com/57413093/70666005-c3180180-1c3b-11ea-8fce-50242dd594ba.png)
 
 This screen will display the results of the player's adventure: number of enemy kills, distance travelled, and the final score. If the result includes a high score, this page will congratulate the player and notify him of his ranking.
