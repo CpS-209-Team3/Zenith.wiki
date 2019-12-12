@@ -58,13 +58,6 @@ Legend
 * WRTH = How many points are awarded to the player when this ship is destroyed <br>
 
 
-
-LSRD = The damage that the ship's lasers inflict<br>
-ACCR = The ship's accuracy<br>
-LSRS = The speed of the lasers that the ship shoots<br>
-
-
-
 ### Relevant Source Code Links:
 
 * Save/Load Methods
