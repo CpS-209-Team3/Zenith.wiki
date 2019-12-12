@@ -62,13 +62,13 @@ Legend
 
 * Save/Load Methods
 
-Zenith.Library2/Game Object Model/World.cs
+https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library2/Game%20Object%20Model/World.cs
 
 * Unit Tests
 
-Zenith.UnitTests/Serialization/SerializationTests.cs
+https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.UnitTests/Serialization/SerializationTests.cs
 
 * Example save file
 
-Zenith.UnitTests/Serialization/Schaubian.txt
+https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.UnitTests/Serialization/Schaubian.txt
 
