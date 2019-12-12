@@ -19,4 +19,6 @@
 | 12/6/19| Collaborating and debugging with teammates | 6 hrs |
 | 12/8/19| Debugging and working on the desktop view | 4 hrs |
 | 12/9/19| More debugging! new problems with pulls | 5 hrs |
-| | Total time spent: | 45 hrs |
+| 12/10/19| Group meetings and bug fixes | 4 hrs |
+| 12/11/19| Wiki update, bug fixes, code comments, and group meetings | 5 hrs |
+| | Total time spent: | 54 hrs |
