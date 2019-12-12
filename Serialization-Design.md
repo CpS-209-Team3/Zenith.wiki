@@ -1,11 +1,11 @@
-## User Story
+## How to use Save and Load
+
 
 When a player creates a new game, he/she is prompted to enter a name. This creates the a serialized text-file of that game with a filename corresponding to the name the player just entered. This saved text-file can be overwritten at any time during gameplay or after completing a level. 
 
 * To load a game the user will be able to choose between two options: new game, and load game. Load game will load the previous save file.
 
 * Every time the game is saved a separate text file in the format "filename.txt" will be created. This saved text file will be in this general format:
-
 
 PLYR <br>
 LVLT <br>
