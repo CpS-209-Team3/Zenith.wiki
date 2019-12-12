@@ -4,7 +4,7 @@ Zenith features two ways to load and save the game.
 
 1. During a game the user can press (S) in order to save the game, and (L) to load the previous save.
 2. During the game the user can press (P) in order to pause the game, and from the popup menu, press the
-the save button. From the Main menu the user can load the previous save by clicking load game.
+the save button. From the Main menu the user can then load the previous save by clicking load game.
 
 Every save file is stored as "Zenith.txt" and whenever a new save file is created the previous save file is overwritten. This means that every time the user loads a game, the game will be based on the most recent save.
 
@@ -62,13 +62,13 @@ Legend
 
 * Save/Load Methods
 
-https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Game%20Object%20Model/GameModel.cs
+Zenith.Library2/Game Object Model/World.cs
 
 * Unit Tests
 
-https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Serialization/SerializationTests.cs
+Zenith.UnitTests/Serialization/SerializationTests.cs
 
-* Text file for testing
+* Example save file
 
-https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library/Serialization/testfile.txt
+Zenith.UnitTests/Serialization/Schaubian.txt
 
