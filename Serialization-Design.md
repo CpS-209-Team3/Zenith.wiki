@@ -1,16 +1,21 @@
 ## How to use Save and Load
 
+Zenith features two ways to load and save the game.
 
-When a player creates a new game, he/she is prompted to enter a name. This creates the a serialized text-file of that game with a filename corresponding to the name the player just entered. This saved text-file can be overwritten at any time during gameplay or after completing a level. 
+1. During a game the user can press (S) in order to save the game, and (L) to load the previous save.
+2. During the game the user can press (P) in order to pause the game, and from the popup menu, press the
+the save button. From the Main menu the user can load the previous save by clicking load game.
 
-* To load a game the user will be able to choose between two options: new game, and load game. Load game will load the previous save file.
+Every save file is stored as "Zenith.txt" and whenever a new save file is created the previous save file is overwritten. This means that every time the user loads a game, the game will be based on the most recent save.
 
-* Every time the game is saved a separate text file in the format "filename.txt" will be created. This saved text file will be in this general format:
-
-PLYR <br>
+## Save file format
+PLNM <br>
 LVLT <br>
 LVL# <br>
 SCR <br>
+CWVE <br>
+ELIW <br>
+CHT <br>
 TYPE, COL, POS, VEL, SIZE, DSTR, HP, RT, FR, BD, LSRD, ACCR, LSRS   <br> ... <br>
 TYPE, COL, POS, VEL, SIZE, DSTR, ISPL, DMG   <br> ... <br>
 TYPE, COL, POS, VEL, SIZE, DSTR <br> ... <br> 
@@ -18,10 +23,13 @@ TYPE, COL, POS, VEL, SIZE, DSTR <br> ... <br>
 Legend
 -------
 
-PLYR = Player's name and the name of the save file <br>
+PLNM = Player's name <br>
 LVLT = The current time in the level when the player saves (in centiseconds)<br>
 LVL# = The current level of the game<br>
 SCR = The Player's current score<br>
+CWVE = The current wave the Player has to face<br>
+ELIW = The number of enemies left in the wave the player has to defeat in order to progress <br>
+CHT = A boolean that determines whether the player is cheating or not <br>
 TYPE = The type of the object (Player star-ship, enemy star-ship, boss, projectile)<br>
 COL = A true or false variable, depending on whether the object can collide with other objects in the game <br>
 POS = A vector that represents the objects' X and Y location <br>
