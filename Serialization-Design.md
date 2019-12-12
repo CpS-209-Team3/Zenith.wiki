@@ -60,7 +60,7 @@ Legend
 
 ### Relevant Source Code Links:
 
-* Save/Load Methods
+* Save/Load Methods (They're near the bottom of the file)
 
 https://github.com/CpS-209-Team3/Zenith/blob/master/Zenith.Library2/Game%20Object%20Model/World.cs
 
